@@ -1,4 +1,4 @@
+
 streamlit
-pypdf
-python-docx
-ollama
+openai
+python-dotenv
